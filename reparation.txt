@@ -1,0 +1,9 @@
+Compresseur_A|250.000|30/11/2026|reparee
+Convoyeur_C|180.500|30/11/2026|reparee
+Presse_E|320.000|30/11/2026|en attente
+Groupe_F|450.000|30/11/2026|reparee
+Tour_H|120.000|30/11/2026|en attente
+Climatisation_I|275.000|30/11/2026|reparee
+Ascenseur_K|390.000|01/12/2026|en attente
+Scanner_L|510.000|01/12/2026|reparee
+Machine_N|600.000|01/12/2026|en attente

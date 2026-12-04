@@ -1,0 +1,7 @@
+501|Ahmed|Moteur|1
+502|Sami|Mecanique|1
+503|Yassine|Electrique|1
+504|Mariem|Electronique|0
+505|Nour|Hydraulique|1
+506|Ines|Climatique|1
+507|Walid|Automatique|1
